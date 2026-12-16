@@ -1,0 +1,125 @@
+{
+  "server_time": "2024-12-15T09:41:00Z",
+  "notices": [
+    {
+      "id": "n_001",
+      "category": "exams",
+      "title_en": "Exam routine published",
+      "title_bn": "পরীক্ষার রুটিন প্রকাশিত",
+      "body_en": "The final exam routine for all classes has been published. Please check the schedule carefully and prepare accordingly. Exams start next Monday.",
+      "body_bn": "সকল শ্রেণীর চূড়ান্ত পরীক্ষার রুটিন প্রকাশ করা হয়েছে। অনুগ্রহ করে সময়সূচী ভালোভাবে দেখে নিন এবং সেই অনুযায়ী প্রস্তুতি নিন। পরীক্ষা আগামী সোমবার থেকে শুরু।",
+      "published_at": "2024-12-15T07:41:00Z",
+      "is_read": false
+    },
+    {
+      "id": "n_002",
+      "category": "classes",
+      "title_en": "New live class added",
+      "title_bn": "নতুন লাইভ ক্লাস যোগ হয়েছে",
+      "body_en": "A new live English class has been scheduled for tomorrow at 6 PM. Join on time to avoid missing important topics.",
+      "body_bn": "আগামীকাল সন্ধ্যা ৬টায় একটি নতুন ইংরেজি লাইভ ক্লাস নির্ধারিত হয়েছে। গুরুত্বপূর্ণ বিষয় মিস না করতে সময়মতো যোগ দিন।",
+      "published_at": "2024-12-14T18:00:00Z",
+      "is_read": false
+    },
+    {
+      "id": "n_003",
+      "category": "general",
+      "title_en": "Holiday notice",
+      "title_bn": "ছুটির বিজ্ঞপ্তি",
+      "body_en": "Classes will be off on Monday for the national holiday. Regular classes resume on Tuesday.",
+      "body_bn": "জাতীয় ছুটির কারণে সোমবার ক্লাস বন্ধ থাকবে। মঙ্গলবার থেকে নিয়মিত ক্লাস শুরু হবে।",
+      "published_at": "2024-12-09T10:00:00Z",
+      "is_read": true
+    },
+    {
+      "id": "n_004",
+      "category": "general",
+      "title_en": "Fee reminder",
+      "title_bn": "ফি রিমাইন্ডার",
+      "body_en": "Please clear your outstanding fees by the end of this week to avoid late charges.",
+      "body_bn": "বিলম্ব ফি এড়াতে এই সপ্তাহের মধ্যে বকেয়া ফি পরিশোধ করুন।",
+      "published_at": "2024-12-08T12:00:00Z",
+      "is_read": true
+    },
+    {
+      "id": "n_005",
+      "category": "classes",
+      "title_en": "Class rescheduled",
+      "title_bn": "ক্লাসের সময় পরিবর্তন",
+      "body_en": "Tomorrow's Math class moves from 4 PM to 5 PM. Please adjust your schedule.",
+      "body_bn": "আগামীকালের গণিত ক্লাস বিকাল ৪টার বদলে ৫টায় হবে। অনুগ্রহ করে সময়সূচী মানিয়ে নিন।",
+      "published_at": "2024-12-15T09:45:00Z",
+      "is_read": false
+    },
+    {
+      "id": "n_006",
+      "category": "exams",
+      "title_en": "Exam reminder",
+      "title_bn": "পরীক্ষার অনুস্মারক",
+      "body_en": "Model Test 2 starts tomorrow at 10 AM. Be ready 10 minutes early.",
+      "body_bn": "মডেল টেস্ট ২ আগামীকাল সকাল ১০টায় শুরু হবে। ১০ মিনিট আগে প্রস্তুত থাকুন।",
+      "published_at": "2024-12-14T16:00:01Z",
+      "is_read": false
+    },
+    {
+      "id": "n_007",
+      "category": "general",
+      "title_en": "App update available",
+      "title_bn": "অ্যাপের নতুন সংস্করণ এসেছে",
+      "body_en": "Update the app to get the latest fixes and features.",
+      "body_bn": "সর্বশেষ ফিক্স ও ফিচার পেতে অ্যাপ আপডেট করুন।",
+      "published_at": "2024-12-13T17:30:00Z",
+      "is_read": true
+    },
+    {
+      "id": "n_008",
+      "category": "classes",
+      "title_en": "Live class recording available",
+      "title_bn": "লাইভ ক্লাসের রেকর্ডিং পাওয়া যাচ্ছে",
+      "body_en": "Yesterday's English class recording is now available in the recordings section.",
+      "body_bn": "গতকালের ইংরেজি ক্লাসের রেকর্ডিং এখন রেকর্ডিং সেকশনে পাওয়া যাচ্ছে।",
+      "published_at": "2024-12-14T19:00:00Z",
+      "is_read": true
+    },
+    {
+      "id": "n_009",
+      "category": "exams",
+      "title_en": "Syllabus updated for final exam",
+      "title_bn": "চূড়ান্ত পরীক্ষার সিলেবাস আপডেট",
+      "body_en": "Chapter 7 and 8 have been added to the final exam syllabus. Download the updated PDF.",
+      "body_bn": "চূড়ান্ত পরীক্ষার সিলেবাসে অধ্যায় ৭ ও ৮ যোগ করা হয়েছে। আপডেটেড পিডিএফ ডাউনলোড করুন।",
+      "published_at": "2024-12-12T14:20:00Z",
+      "is_read": false
+    },
+    {
+      "id": "n_010",
+      "category": "general",
+      "title_en": "Library closed this weekend",
+      "title_bn": "এই সপ্তাহান্তে লাইব্রেরি বন্ধ",
+      "body_en": "The school library will remain closed on Saturday and Sunday for maintenance.",
+      "body_bn": "রক্ষণাবেক্ষণের জন্য শনি ও রবিবার স্কুল লাইব্রেরি বন্ধ থাকবে।",
+      "published_at": "2024-12-11T09:00:00Z",
+      "is_read": true
+    },
+    {
+      "id": "n_011",
+      "category": "classes",
+      "title_en": "Science lab session",
+      "title_bn": "বিজ্ঞান ল্যাব সেশন",
+      "body_en": "Practical science lab for Class 9 will be held on Friday at 2 PM in Lab 2.",
+      "body_bn": "নবম শ্রেণীর ব্যবহারিক বিজ্ঞান ল্যাব শুক্রবার দুপুর ২টায় ল্যাব ২-এ অনুষ্ঠিত হবে।",
+      "published_at": "2024-12-10T11:30:00Z",
+      "is_read": false
+    },
+    {
+      "id": "n_012",
+      "category": "general",
+      "title_en": "Parent-teacher meeting",
+      "title_bn": "অভিভাবক-শিক্ষক সভা",
+      "body_en": "PTM is scheduled for next Saturday from 10 AM to 1 PM. Please inform your parents.",
+      "body_bn": "আগামী শনিবার সকাল ১০টা থেকে ১টা পর্যন্ত অভিভাবক-শিক্ষক সভা। অভিভাবকদের জানিয়ে দিন।",
+      "published_at": "2024-12-09T15:45:00Z",
+      "is_read": true
+    }
+  ]
+}
